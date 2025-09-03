@@ -1,6 +1,6 @@
 # API de Gerenciamento de Tarefas
 
-Esta é uma API RESTful para gerenciamento de tarefas, desenvolvida em Java 21 com Spring Boot, usando PostgreSQL e Lombok.
+Esta é uma API RESTful para gerenciamento de tarefas, desenvolvida em Java 21 com Spring Boot, usando MySQL e Lombok.
 
 ## Funcionalidades
 
@@ -14,12 +14,12 @@ Esta é uma API RESTful para gerenciamento de tarefas, desenvolvida em Java 21 c
 
 - Java 21 LTS
 - Maven 3.6+
-- PostgreSQL 12+
+- MySQL 8.0+
 
 ## Configuração do Banco de Dados
 
-1. Instale o PostgreSQL
-2. Crie um banco de dados chamado `tarefas_db`
+1. Instale o MySQL
+2. Crie um banco de dados chamado `tarefas_db` (ou qualquer nome de sua preferência)
 3. Atualize as credenciais no arquivo `src/main/resources/application.properties`:
    ```properties
    spring.datasource.username=seu_usuario
@@ -93,14 +93,14 @@ src/
 - **Java 21 LTS**
 - **Spring Boot 3.2.0**
 - **Spring Data JPA**
-- **PostgreSQL**
+- **MySQL**
 - **Lombok**
 - **Maven**
 
 ## Configurações do Projeto
 
 - **DDL Auto**: `update` - Cria/atualiza tabelas automaticamente
-- **Dialect**: PostgreSQL
+- **Dialect**: MySQL
 - **Porta**: 8080
 - **Logs SQL**: Habilitados para desenvolvimento
 
